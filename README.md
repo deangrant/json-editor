@@ -41,8 +41,8 @@ Pinned versions live in [`package.json`](package.json) (`packageManager`) and
 
 ## Requirements
 
-- Node.js `>=22`
-- pnpm `12.5.1` (pinned via `packageManager`)
+- Node.js `>=24.22.1 || >=26.12.1`
+- pnpm `12.22.0` (pinned via `packageManager`)
 
 ```bash
 corepack enable
